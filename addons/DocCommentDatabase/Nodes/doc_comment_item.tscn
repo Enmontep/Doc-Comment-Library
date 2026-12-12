@@ -1,0 +1,124 @@
+[gd_scene format=3 uid="uid://c7x2t52a18wqr"]
+
+[ext_resource type="Texture2D" uid="uid://bre1mhjossdpn" path="res://addons/DocCommentDatabase/Icons/Comment Remove/comment_remove_normal.svg" id="1_c4776"]
+[ext_resource type="Texture2D" uid="uid://dpumgpf3feq5i" path="res://addons/DocCommentDatabase/Icons/copy.svg" id="1_ho4yj"]
+[ext_resource type="Script" uid="uid://dy41kf7ahc3x1" path="res://addons/DocCommentDatabase/Scripts/copy_comment.gd" id="2_dp3pf"]
+[ext_resource type="Texture2D" uid="uid://qc2ayv1x4max" path="res://addons/DocCommentDatabase/Icons/Comment Remove/comment_remove_pressed.svg" id="2_lm0ch"]
+[ext_resource type="Texture2D" uid="uid://ch7h2ik4wlhwc" path="res://addons/DocCommentDatabase/Icons/Comment Remove/comment_remove_hover.svg" id="3_b08ep"]
+[ext_resource type="Texture2D" uid="uid://beyl3ioqw3a56" path="res://addons/DocCommentDatabase/Icons/Comment Remove/comment_remove_disabled.svg" id="4_ubvt3"]
+[ext_resource type="Script" uid="uid://jlrlxedpmulf" path="res://addons/DocCommentDatabase/Scripts/comment_remove_button.gd" id="5_lm0ch"]
+[ext_resource type="Script" uid="uid://brciwwtvab1gb" path="res://addons/DocCommentDatabase/Scripts/comment_name_box.gd" id="6_b08ep"]
+[ext_resource type="Script" uid="uid://b2s47ebni0i5f" path="res://addons/DocCommentDatabase/Scripts/text_edit_one_line.gd" id="7_ubvt3"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_dp3pf"]
+content_margin_left = 4.0
+content_margin_top = 4.0
+content_margin_right = 4.0
+content_margin_bottom = 4.0
+bg_color = Color(0.1, 0.1, 0.1, 0.6)
+corner_radius_top_left = 3
+corner_radius_top_right = 3
+corner_radius_bottom_right = 3
+corner_radius_bottom_left = 3
+corner_detail = 5
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_bw1lg"]
+content_margin_left = 4.0
+content_margin_top = 4.0
+content_margin_right = 4.0
+content_margin_bottom = 4.0
+bg_color = Color(0, 0, 0, 0.6)
+corner_radius_top_left = 3
+corner_radius_top_right = 3
+corner_radius_bottom_right = 3
+corner_radius_bottom_left = 3
+corner_detail = 5
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_kugu0"]
+content_margin_left = 4.0
+content_margin_top = 4.0
+content_margin_right = 4.0
+content_margin_bottom = 4.0
+bg_color = Color(0.225, 0.225, 0.225, 0.6)
+corner_radius_top_left = 3
+corner_radius_top_right = 3
+corner_radius_bottom_right = 3
+corner_radius_bottom_left = 3
+corner_detail = 5
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_u32ke"]
+content_margin_left = 4.0
+content_margin_top = 4.0
+content_margin_right = 4.0
+content_margin_bottom = 4.0
+bg_color = Color(0.1, 0.1, 0.1, 0.3)
+corner_radius_top_left = 3
+corner_radius_top_right = 3
+corner_radius_bottom_right = 3
+corner_radius_bottom_left = 3
+corner_detail = 5
+
+[node name="DocCommentItem" type="Control" unique_id=546858407]
+layout_mode = 3
+anchors_preset = 10
+anchor_right = 1.0
+offset_bottom = 93.0
+grow_horizontal = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="." unique_id=856684345]
+layout_mode = 1
+anchors_preset = 10
+anchor_right = 1.0
+offset_bottom = 72.0
+grow_horizontal = 2
+
+[node name="TextureButton" type="TextureButton" parent="HBoxContainer" unique_id=696554677]
+custom_minimum_size = Vector2(36, 72)
+custom_maximum_size = Vector2(72, 72)
+layout_mode = 2
+texture_normal = ExtResource("1_c4776")
+texture_pressed = ExtResource("2_lm0ch")
+texture_hover = ExtResource("3_b08ep")
+texture_disabled = ExtResource("4_ubvt3")
+stretch_mode = 0
+script = ExtResource("5_lm0ch")
+
+[node name="ItemNameEdit" type="TextEdit" parent="HBoxContainer" unique_id=978328441]
+custom_minimum_size = Vector2(0, 64)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 4
+theme_override_font_sizes/font_size = 32
+placeholder_text = "Item Name"
+scroll_fit_content_width = true
+script = ExtResource("6_b08ep")
+
+[node name="ItemName" type="Label" parent="HBoxContainer" unique_id=1425677102]
+visible = false
+layout_mode = 2
+theme_override_font_sizes/font_size = 42
+text = ":"
+
+[node name="Comment" type="TextEdit" parent="HBoxContainer" unique_id=1243681073]
+visible = false
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 32
+placeholder_text = "Doc Comment"
+script = ExtResource("7_ubvt3")
+
+[node name="Button" type="Button" parent="HBoxContainer" unique_id=1263414003]
+visible = false
+custom_minimum_size = Vector2(72, 72)
+layout_mode = 2
+theme_override_styles/normal = SubResource("StyleBoxFlat_dp3pf")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_bw1lg")
+theme_override_styles/hover = SubResource("StyleBoxFlat_kugu0")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_u32ke")
+icon = ExtResource("1_ho4yj")
+expand_icon = true
+script = ExtResource("2_dp3pf")
+
+[connection signal="pressed" from="HBoxContainer/TextureButton" to="HBoxContainer/TextureButton" method="_on_pressed"]
+[connection signal="focus_exited" from="HBoxContainer/ItemNameEdit" to="HBoxContainer/ItemNameEdit" method="_on_focus_exited"]
+[connection signal="pressed" from="HBoxContainer/Button" to="HBoxContainer/Button" method="_on_pressed"]
