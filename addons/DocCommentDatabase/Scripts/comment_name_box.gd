@@ -12,7 +12,6 @@ func _on_focus_exited() -> void:
 	for child in container.get_children():
 		if child is TextureButton:
 			continue
-		print(child.name)
 		if child.name == text:
 			return
 	item_name.text = text+':'
@@ -21,7 +20,6 @@ func _on_focus_exited() -> void:
 	item_name.visible = true
 	visible = false
 	get_parent().get_parent().name = text
-	print(item_name.visible)
 
 
 func _input(event: InputEvent) -> void:

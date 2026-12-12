@@ -6,22 +6,33 @@ signal dock_opened
 
 var comment_file_path = 'addons/DocCommentDatabase/doc_comments.cfg'
 var dock: EditorDock
-var vis: bool = false
+var vis: bool = true
+var vis_flip: bool = false
 var data: Dictionary[String, String] = {}
 var doc_comment_nodes
 
 func _ready() -> void:
 	dock_closed.connect(_dock_closed)
 	dock_opened.connect(_dock_opened)
+	var file = ConfigFile.new()
+	var file_exist = file.load(comment_file_path)
+	if file_exist != OK:
+		return
+	var keys = file.get_section_keys('Comments')
+	for key in keys:
+		data.set(key, file.get_value('Comments',key))
+	print(data)
 
 
 func _process(delta: float) -> void:
 	if vis != dock.visible:
-		if dock.visible:
-			dock_opened.emit()
-		else:
-			dock_closed.emit()
+		if vis_flip:
+			if dock.visible:
+				dock_opened.emit()
+			else:
+				dock_closed.emit()
 		vis = dock.visible
+		vis_flip = true
 	doc_comment_nodes = dock.get_child(0).get_child(0).get_children()
 	if doc_comment_nodes == []:
 		return
@@ -65,6 +76,7 @@ func _exit_tree():
 
 
 func _dock_opened():
+	print("open")
 	var file = ConfigFile.new()
 	var file_exist = file.load(comment_file_path)
 	if file_exist != OK:
@@ -80,19 +92,22 @@ func _dock_opened():
 		var new_comment = comment_scene.instantiate()
 		new_comment.name = key
 		var comment_nodes = new_comment.get_child(0)
-		comment_nodes.get_child(2).text = key
+		comment_nodes.get_child(2).text = key+':'
 		comment_nodes.get_child(3).text = data.get(key)
 		comment_nodes.get_child(1).visible = false
 		comment_nodes.get_child(2).visible = true
 		comment_nodes.get_child(3).visible = true
 		comment_nodes.get_child(4).visible = true
 		dock.get_child(0).get_child(0).get_child(0).add_child(new_comment)
-	dock.get_child(0).get_child(0).get_child(0).get_child(0).move_to_front()
 
 func _dock_closed():
+	print("closed")
+	var comment_container = dock.get_child(0).get_child(0).get_child(0)
+	data = {}
+	for comment_node in comment_container.get_children():
+		var comment_nodes = comment_node.get_child(0)
+		data.set(comment_nodes.get_child(2).text, comment_nodes.get_child(3).text)
 	var file = ConfigFile.new()
 	for key in data:
 		file.set_value('Comments', key, data.get(key))
 	file = file.save(comment_file_path)
-	if file == OK:
-		print('hi')
