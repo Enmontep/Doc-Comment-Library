@@ -1,11 +1,13 @@
 [gd_scene format=3 uid="uid://cck4rvkbmiu8u"]
 
 [ext_resource type="Script" uid="uid://cwkv2piu3gfus" path="res://addons/DocCommentDatabase/Scripts/search_sorter.gd" id="1_p7os7"]
+[ext_resource type="Script" uid="uid://df35dwetl027r" path="res://addons/DocCommentDatabase/scroll_buffer.gd" id="2_n26bl"]
 [ext_resource type="Texture2D" uid="uid://qc2ayv1x4max" path="res://addons/DocCommentDatabase/Icons/Comment Add/comment_add_pressed.svg" id="2_p7os7"]
 [ext_resource type="Texture2D" uid="uid://bre1mhjossdpn" path="res://addons/DocCommentDatabase/Icons/Comment Add/comment_add_normal.svg" id="2_x7oe4"]
 [ext_resource type="Texture2D" uid="uid://ch7h2ik4wlhwc" path="res://addons/DocCommentDatabase/Icons/Comment Add/comment_add_hover.svg" id="4_xj582"]
 [ext_resource type="Texture2D" uid="uid://beyl3ioqw3a56" path="res://addons/DocCommentDatabase/Icons/Comment Add/comment_add_disabled.svg" id="5_n26bl"]
 [ext_resource type="Script" uid="uid://ege5ic2tvhe3" path="res://addons/DocCommentDatabase/Scripts/comment_add.gd" id="6_epxgq"]
+[ext_resource type="PackedScene" uid="uid://c7x2t52a18wqr" path="res://addons/DocCommentDatabase/Nodes/doc_comment_item.tscn" id="7_xj582"]
 [ext_resource type="Script" uid="uid://b2s47ebni0i5f" path="res://addons/DocCommentDatabase/Scripts/text_edit_one_line.gd" id="8_x7oe4"]
 [ext_resource type="Texture2D" uid="uid://dpumgpf3feq5i" path="res://addons/DocCommentDatabase/Icons/copy.svg" id="9_xj582"]
 [ext_resource type="Script" uid="uid://dsc54uxty2asa" path="res://addons/DocCommentDatabase/Scripts/default_comment_copy.gd" id="10_n26bl"]
@@ -82,6 +84,10 @@ size_flags_horizontal = 3
 theme_override_constants/separation = 100
 script = ExtResource("1_p7os7")
 
+[node name="Control" type="Control" parent="ScrollContainer/VBoxContainer" unique_id=2018899393]
+layout_mode = 2
+script = ExtResource("2_n26bl")
+
 [node name="HBoxContainer" type="HBoxContainer" parent="." unique_id=1615354483]
 layout_mode = 1
 anchors_preset = 10
@@ -99,6 +105,7 @@ texture_hover = ExtResource("4_xj582")
 texture_disabled = ExtResource("5_n26bl")
 stretch_mode = 0
 script = ExtResource("6_epxgq")
+_comment = ExtResource("7_xj582")
 
 [node name="TextEdit" type="TextEdit" parent="HBoxContainer" unique_id=1698231658]
 layout_mode = 2
