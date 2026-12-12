@@ -3,13 +3,13 @@ extends TextEdit
 ## The code for the text input for the comment's name
 
 ## The item name lable
-@onready var item_name: Label = $"../ItemName"
+@onready var _item_name: Label = $"../ItemName"
 
 ## The comment entry box
-@onready var comment: TextEdit = $"../Comment"
+@onready var _comment: TextEdit = $"../Comment"
 
 ## The copy button
-@onready var button: Button = $"../Button"
+@onready var _button: Button = $"../Button"
 
 
 ## Called when the [Control] loses the focus
@@ -26,10 +26,10 @@ func _on_focus_exited() -> void:
 			return
 	
 	# Makes the comment if you can
-	item_name.text = text+':'
-	comment.visible = true
-	button.visible = true
-	item_name.visible = true
+	_item_name.text = text+':'
+	_comment.visible = true
+	_button.visible = true
+	_item_name.visible = true
 	visible = false
 	get_parent().get_parent().name = text
 
