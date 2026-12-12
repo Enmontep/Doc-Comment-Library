@@ -81,5 +81,5 @@ func _process(delta: float) -> void:
 
 ## Called when the node exits the tree
 func _exit_tree():
-	remove_dock(dock)
-	dock.queue_free()
+	remove_dock(_dock)
+	_dock.queue_free()
