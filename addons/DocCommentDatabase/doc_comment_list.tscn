@@ -1,13 +1,63 @@
 [gd_scene format=3 uid="uid://cck4rvkbmiu8u"]
 
 [ext_resource type="PackedScene" uid="uid://c7x2t52a18wqr" path="res://addons/DocCommentDatabase/Nodes/doc_comment_item.tscn" id="1_brkd1"]
-[ext_resource type="Script" uid="uid://cwkv2piu3gfus" path="res://addons/DocCommentDatabase/Scripts/searh_sorter.gd" id="1_p7os7"]
+[ext_resource type="Script" uid="uid://cwkv2piu3gfus" path="res://addons/DocCommentDatabase/Scripts/search_sorter.gd" id="1_p7os7"]
 [ext_resource type="Texture2D" uid="uid://qc2ayv1x4max" path="res://addons/DocCommentDatabase/Icons/Comment Add/comment_add_pressed.svg" id="2_p7os7"]
 [ext_resource type="Texture2D" uid="uid://bre1mhjossdpn" path="res://addons/DocCommentDatabase/Icons/Comment Add/comment_add_normal.svg" id="2_x7oe4"]
 [ext_resource type="Texture2D" uid="uid://ch7h2ik4wlhwc" path="res://addons/DocCommentDatabase/Icons/Comment Add/comment_add_hover.svg" id="4_xj582"]
 [ext_resource type="Texture2D" uid="uid://beyl3ioqw3a56" path="res://addons/DocCommentDatabase/Icons/Comment Add/comment_add_disabled.svg" id="5_n26bl"]
 [ext_resource type="Script" uid="uid://ege5ic2tvhe3" path="res://addons/DocCommentDatabase/Scripts/comment_add.gd" id="6_epxgq"]
 [ext_resource type="Script" uid="uid://b2s47ebni0i5f" path="res://addons/DocCommentDatabase/Scripts/text_edit_one_line.gd" id="8_x7oe4"]
+[ext_resource type="Texture2D" uid="uid://dpumgpf3feq5i" path="res://addons/DocCommentDatabase/Icons/copy.svg" id="9_xj582"]
+[ext_resource type="Script" uid="uid://dsc54uxty2asa" path="res://addons/DocCommentDatabase/default_comment_copy.gd" id="10_n26bl"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_hv8v0"]
+content_margin_left = 4.0
+content_margin_top = 4.0
+content_margin_right = 4.0
+content_margin_bottom = 4.0
+bg_color = Color(0.1, 0.1, 0.1, 0.6)
+corner_radius_top_left = 3
+corner_radius_top_right = 3
+corner_radius_bottom_right = 3
+corner_radius_bottom_left = 3
+corner_detail = 5
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_cp2sw"]
+content_margin_left = 4.0
+content_margin_top = 4.0
+content_margin_right = 4.0
+content_margin_bottom = 4.0
+bg_color = Color(0, 0, 0, 0.6)
+corner_radius_top_left = 3
+corner_radius_top_right = 3
+corner_radius_bottom_right = 3
+corner_radius_bottom_left = 3
+corner_detail = 5
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_at6nb"]
+content_margin_left = 4.0
+content_margin_top = 4.0
+content_margin_right = 4.0
+content_margin_bottom = 4.0
+bg_color = Color(0.225, 0.225, 0.225, 0.6)
+corner_radius_top_left = 3
+corner_radius_top_right = 3
+corner_radius_bottom_right = 3
+corner_radius_bottom_left = 3
+corner_detail = 5
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_xpc2b"]
+content_margin_left = 4.0
+content_margin_top = 4.0
+content_margin_right = 4.0
+content_margin_bottom = 4.0
+bg_color = Color(0.1, 0.1, 0.1, 0.3)
+corner_radius_top_left = 3
+corner_radius_top_right = 3
+corner_radius_bottom_right = 3
+corner_radius_bottom_left = 3
+corner_detail = 5
 
 [node name="Dock" type="Control" unique_id=1580741496]
 custom_minimum_size = Vector2(1, 1)
@@ -59,4 +109,16 @@ theme_override_font_sizes/font_size = 32
 placeholder_text = "Search"
 script = ExtResource("8_x7oe4")
 
+[node name="CopyButton" type="Button" parent="HBoxContainer" unique_id=363169099]
+custom_minimum_size = Vector2(72, 72)
+layout_mode = 2
+theme_override_styles/normal = SubResource("StyleBoxFlat_hv8v0")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_cp2sw")
+theme_override_styles/hover = SubResource("StyleBoxFlat_at6nb")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_xpc2b")
+icon = ExtResource("9_xj582")
+expand_icon = true
+script = ExtResource("10_n26bl")
+
 [connection signal="pressed" from="HBoxContainer/Button" to="HBoxContainer/Button" method="_on_pressed"]
+[connection signal="pressed" from="HBoxContainer/CopyButton" to="HBoxContainer/CopyButton" method="_on_pressed"]

@@ -1,16 +1,11 @@
 
 @tool
 extends TextEdit
+## The code for the text edist that only have one line of text
 
 
+## Called whenever the player inputs something
 func _input(event: InputEvent) -> void:
-	if event.is_action_pressed("ui_accept"):
-		release_focus()
-
-
-func _is_pos_in(checkpos: Vector2):
-	var gr=get_global_rect()
-	return (
-			checkpos.x>=gr.position.x and checkpos.y>=gr.position.y
-			and checkpos.x<gr.end.x and checkpos.y<gr.end.y
-	)
+	if event is InputEventKey:
+		if event.physical_keycode == KEY_ENTER:
+			release_focus()
