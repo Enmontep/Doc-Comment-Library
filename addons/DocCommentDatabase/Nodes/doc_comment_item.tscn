@@ -9,6 +9,11 @@
 [ext_resource type="Script" uid="uid://jlrlxedpmulf" path="res://addons/DocCommentDatabase/Scripts/comment_remove_button.gd" id="5_lm0ch"]
 [ext_resource type="Script" uid="uid://brciwwtvab1gb" path="res://addons/DocCommentDatabase/Scripts/comment_name_box.gd" id="6_b08ep"]
 [ext_resource type="Script" uid="uid://b2s47ebni0i5f" path="res://addons/DocCommentDatabase/Scripts/text_edit_one_line.gd" id="7_ubvt3"]
+[ext_resource type="Script" uid="uid://dn3t5u06pow0a" path="res://addons/DocCommentDatabase/Scripts/comment_move.gd" id="10_kqlmk"]
+[ext_resource type="Texture2D" uid="uid://b4ry6wb431k25" path="res://addons/DocCommentDatabase/Icons/Comment Move/comment_move_normal.svg" id="10_ui3ia"]
+[ext_resource type="Texture2D" uid="uid://1lpmw0ojhtaa" path="res://addons/DocCommentDatabase/Icons/Comment Move/comment_move_pressed.svg" id="11_blald"]
+[ext_resource type="Texture2D" uid="uid://b4wrha3pnfajp" path="res://addons/DocCommentDatabase/Icons/Comment Move/comment_move_hover.svg" id="12_njjk3"]
+[ext_resource type="Texture2D" uid="uid://bde4wwa1fhxjj" path="res://addons/DocCommentDatabase/Icons/Comment Move/comment_move_disabled.svg" id="13_ffpt5"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_dp3pf"]
 content_margin_left = 4.0
@@ -62,13 +67,15 @@ corner_detail = 5
 layout_mode = 3
 anchors_preset = 10
 anchor_right = 1.0
-offset_bottom = 93.0
+offset_bottom = 100.0
 grow_horizontal = 2
 
 [node name="HBoxContainer" type="HBoxContainer" parent="." unique_id=856684345]
 layout_mode = 1
 anchors_preset = 10
 anchor_right = 1.0
+offset_left = 19.0
+offset_right = -19.0
 offset_bottom = 72.0
 grow_horizontal = 2
 
@@ -118,6 +125,16 @@ theme_override_styles/disabled = SubResource("StyleBoxFlat_u32ke")
 icon = ExtResource("1_ho4yj")
 expand_icon = true
 script = ExtResource("2_dp3pf")
+
+[node name="MoveButton" type="TextureButton" parent="HBoxContainer" unique_id=1186167248]
+custom_maximum_size = Vector2(72, 72)
+layout_mode = 2
+texture_normal = ExtResource("10_ui3ia")
+texture_pressed = ExtResource("11_blald")
+texture_hover = ExtResource("12_njjk3")
+texture_disabled = ExtResource("13_ffpt5")
+stretch_mode = 0
+script = ExtResource("10_kqlmk")
 
 [connection signal="pressed" from="HBoxContainer/TextureButton" to="HBoxContainer/TextureButton" method="_on_pressed"]
 [connection signal="focus_exited" from="HBoxContainer/ItemNameEdit" to="HBoxContainer/ItemNameEdit" method="_on_focus_exited"]

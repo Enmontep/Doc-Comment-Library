@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="128mm"
+   height="128mm"
+   viewBox="0 0 128 128"
+   version="1.1"
+   id="svg1"
+   sodipodi:docname="comment_up_normal.svg"
+   inkscape:version="1.4.3 (0d15f750, 2025-12-25)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#505050"
+     bordercolor="#eeeeee"
+     borderopacity="1"
+     inkscape:showpageshadow="0"
+     inkscape:pageopacity="0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#505050"
+     inkscape:document-units="mm"
+     inkscape:zoom="1.2050944"
+     inkscape:cx="241.88976"
+     inkscape:cy="241.88976"
+     inkscape:current-layer="svg1" />
+  <defs
+     id="defs1" />
+  <path
+     id="rect1"
+     style="fill:#1a1a1a;fill-opacity:0.60000002;stroke:none;stroke-width:6.4421;stroke-linecap:round;stroke-linejoin:round;paint-order:fill markers stroke"
+     d="M 8.8728434 0 C 3.9552303 0.013559 3.7599553e-15 4.6214687 0 10.343038 L 0 21.657076 C 0 27.387082 3.9668446 31.999597 8.8945475 31.999597 L 48.000171 31.999597 L 79.999768 31.999597 L 119.10539 31.999597 C 124.03309 31.999597 127.99994 27.387082 127.99994 21.657076 L 127.99994 10.343038 C 127.99994 4.6214687 124.04471 0.013559 119.1271 0 L 79.999768 0 L 48.000171 0 L 8.8728434 0 z M 8.8728434 48.000171 C 3.9552303 48.01373 3.7599553e-15 52.62164 0 58.343209 L 0 69.657247 C 0 75.387253 3.9668446 79.999768 8.8945475 79.999768 L 48.000171 79.999768 L 79.999768 79.999768 L 119.10539 79.999768 C 124.03309 79.999768 127.99994 75.387253 127.99994 69.657247 L 127.99994 58.343209 C 127.99994 52.62164 124.04471 48.01373 119.1271 48.000171 L 79.999768 48.000171 L 48.000171 48.000171 L 8.8728434 48.000171 z M 8.8728434 96.000342 C 3.9552303 96.013902 3.7599553e-15 100.62181 0 106.34338 L 0 117.65742 C 0 123.38743 3.9668446 127.99994 8.8945475 127.99994 L 48.000171 127.99994 L 79.999768 127.99994 L 119.10539 127.99994 C 124.03309 127.99994 127.99994 123.38742 127.99994 117.65742 L 127.99994 106.34338 C 127.99994 100.62181 124.04471 96.013901 119.1271 96.000342 L 79.999768 96.000342 L 48.000171 96.000342 L 8.8728434 96.000342 z " />
+</svg>

@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="128mm"
+   height="128mm"
+   viewBox="0 0 128 128"
+   version="1.1"
+   id="svg1"
+   sodipodi:docname="comment_up_hover.svg"
+   inkscape:version="1.4.3 (0d15f750, 2025-12-25)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#505050"
+     bordercolor="#eeeeee"
+     borderopacity="1"
+     inkscape:showpageshadow="0"
+     inkscape:pageopacity="0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#505050"
+     inkscape:document-units="mm"
+     inkscape:zoom="1.2050944"
+     inkscape:cx="241.88976"
+     inkscape:cy="241.88976"
+     inkscape:current-layer="svg1"
+     showguides="false" />
+  <defs
+     id="defs1" />
+  <path
+     id="rect1"
+     style="fill:#393939;fill-opacity:0.6;stroke:none;stroke-width:6.4421;stroke-linecap:round;stroke-linejoin:round;paint-order:fill markers stroke"
+     d="M 8.872873,3e-5 C 3.95526,0.01359 3e-5,4.621499 3e-5,10.343068 v 11.314038 c 0,5.730006 3.966845,10.342521 8.894548,10.342521 H 48.000201 79.9998 119.10542 c 4.9277,0 8.89455,-4.612515 8.89455,-10.342521 V 10.343068 c 0,-5.721569 -3.95523,-10.329479 -8.87284,-10.343038 H 79.9998 48.000201 Z m 0,48.000171 C 3.95526,48.01376 3e-5,52.62167 3e-5,58.343239 v 11.314038 c 0,5.730006 3.966845,10.342521 8.894548,10.342521 H 48.000201 79.9998 119.10542 c 4.9277,0 8.89455,-4.612515 8.89455,-10.342521 V 58.343239 c 0,-5.721569 -3.95523,-10.329479 -8.87284,-10.343038 H 79.9998 48.000201 Z m 0,48.000171 C 3.95526,96.013932 3e-5,100.62184 3e-5,106.34341 v 11.31404 c 0,5.73001 3.966845,10.34252 8.894548,10.34252 H 48.000201 79.9998 119.10542 c 4.9277,0 8.89455,-4.61252 8.89455,-10.34252 v -11.31404 c 0,-5.72157 -3.95523,-10.329479 -8.87284,-10.343038 H 79.9998 48.000201 Z" />
+</svg>
