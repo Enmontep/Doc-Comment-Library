@@ -27,12 +27,12 @@ func _enter_tree():
 	_dock.title = "Doc Comments"
 	
 	# Sets the dock's default stuff
-	_dock.default_slot = EditorDock.DOCK_SLOT_LEFT_UL
-	_dock.available_layouts = EditorDock.DOCK_LAYOUT_VERTICAL | EditorDock.DOCK_LAYOUT_FLOATING
+	_dock.default_slot = EditorDock.DOCK_SLOT_BOTTOM
+	_dock.available_layouts = EditorDock.DOCK_SLOT_BOTTOM_L | EditorDock.DOCK_SLOT_BOTTOM_R
 	
 	# Adds the dock to the scene
 	add_dock(_dock)
-
+	_dock.make_visible()
 
 ## Called after all of the node enter the tree
 func _make_comment_list() -> void:
