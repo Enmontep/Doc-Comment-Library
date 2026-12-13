@@ -95,6 +95,7 @@ size_flags_horizontal = 3
 size_flags_vertical = 4
 theme_override_font_sizes/font_size = 32
 placeholder_text = "Item Name"
+scroll_fit_content_height = true
 scroll_fit_content_width = true
 script = ExtResource("6_wqrel")
 
@@ -110,6 +111,7 @@ layout_mode = 2
 size_flags_horizontal = 3
 theme_override_font_sizes/font_size = 32
 placeholder_text = "Doc Comment"
+scroll_fit_content_height = true
 script = ExtResource("7_i3lfl")
 
 [node name="Button" type="Button" parent="HBoxContainer2" unique_id=561590761]
