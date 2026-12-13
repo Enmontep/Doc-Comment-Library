@@ -11,6 +11,9 @@ extends TextEdit
 ## The copy button
 @onready var _button: Button = $"../Button"
 
+## The move button
+@onready var _move_button: TextureButton = $"../MoveButton"
+
 
 ## Called when the [Control] loses the focus
 func _on_focus_exited() -> void:
@@ -30,6 +33,7 @@ func _on_focus_exited() -> void:
 	_comment.visible = true
 	_button.visible = true
 	_item_name.visible = true
+	_move_button.visible = true
 	visible = false
 	get_parent().get_parent().name = text
 

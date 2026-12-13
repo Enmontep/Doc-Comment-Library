@@ -69,13 +69,12 @@ anchors_preset = 10
 anchor_right = 1.0
 offset_bottom = 100.0
 grow_horizontal = 2
+metadata/_edit_vertical_guides_ = [-16.0]
 
 [node name="HBoxContainer" type="HBoxContainer" parent="." unique_id=856684345]
 layout_mode = 1
 anchors_preset = 10
 anchor_right = 1.0
-offset_left = 19.0
-offset_right = -19.0
 offset_bottom = 72.0
 grow_horizontal = 2
 
@@ -127,6 +126,7 @@ expand_icon = true
 script = ExtResource("2_dp3pf")
 
 [node name="MoveButton" type="TextureButton" parent="HBoxContainer" unique_id=1186167248]
+visible = false
 custom_maximum_size = Vector2(72, 72)
 layout_mode = 2
 texture_normal = ExtResource("10_ui3ia")
