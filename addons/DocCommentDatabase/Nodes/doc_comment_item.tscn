@@ -1,19 +1,19 @@
 [gd_scene format=3 uid="uid://c7x2t52a18wqr"]
 
-[ext_resource type="Texture2D" uid="uid://b5nqyjopbvfbe" path="res://addons/DocCommentDatabase/Icons/Comment Remove/comment_remove_normal.svg" id="1_c4776"]
-[ext_resource type="Texture2D" uid="uid://dpumgpf3feq5i" path="res://addons/DocCommentDatabase/Icons/copy.svg" id="1_ho4yj"]
-[ext_resource type="Script" uid="uid://dy41kf7ahc3x1" path="res://addons/DocCommentDatabase/Scripts/copy_comment.gd" id="2_dp3pf"]
-[ext_resource type="Texture2D" uid="uid://ckxnxkjd6wvwk" path="res://addons/DocCommentDatabase/Icons/Comment Remove/comment_remove_pressed.svg" id="2_lm0ch"]
-[ext_resource type="Texture2D" uid="uid://cnb47g016wx2i" path="res://addons/DocCommentDatabase/Icons/Comment Remove/comment_remove_hover.svg" id="3_b08ep"]
-[ext_resource type="Texture2D" uid="uid://dm7yntmb5nxxs" path="res://addons/DocCommentDatabase/Icons/Comment Remove/comment_remove_disabled.svg" id="4_ubvt3"]
-[ext_resource type="Script" uid="uid://jlrlxedpmulf" path="res://addons/DocCommentDatabase/Scripts/comment_remove_button.gd" id="5_lm0ch"]
-[ext_resource type="Script" uid="uid://brciwwtvab1gb" path="res://addons/DocCommentDatabase/Scripts/comment_name_box.gd" id="6_b08ep"]
-[ext_resource type="Script" uid="uid://b2s47ebni0i5f" path="res://addons/DocCommentDatabase/Scripts/text_edit_one_line.gd" id="7_ubvt3"]
-[ext_resource type="Script" uid="uid://dn3t5u06pow0a" path="res://addons/DocCommentDatabase/Scripts/comment_move.gd" id="10_kqlmk"]
-[ext_resource type="Texture2D" uid="uid://b4ry6wb431k25" path="res://addons/DocCommentDatabase/Icons/Comment Move/comment_move_normal.svg" id="10_ui3ia"]
-[ext_resource type="Texture2D" uid="uid://1lpmw0ojhtaa" path="res://addons/DocCommentDatabase/Icons/Comment Move/comment_move_pressed.svg" id="11_blald"]
-[ext_resource type="Texture2D" uid="uid://b4wrha3pnfajp" path="res://addons/DocCommentDatabase/Icons/Comment Move/comment_move_hover.svg" id="12_njjk3"]
-[ext_resource type="Texture2D" uid="uid://bde4wwa1fhxjj" path="res://addons/DocCommentDatabase/Icons/Comment Move/comment_move_disabled.svg" id="13_ffpt5"]
+[ext_resource type="Texture2D" uid="uid://b5nqyjopbvfbe" path="res://addons/DocCommentDatabase/Icons/Comment Remove/comment_remove_normal.svg" id="1_ui3ia"]
+[ext_resource type="Texture2D" uid="uid://ckxnxkjd6wvwk" path="res://addons/DocCommentDatabase/Icons/Comment Remove/comment_remove_pressed.svg" id="2_blald"]
+[ext_resource type="Texture2D" uid="uid://cnb47g016wx2i" path="res://addons/DocCommentDatabase/Icons/Comment Remove/comment_remove_hover.svg" id="3_njjk3"]
+[ext_resource type="Texture2D" uid="uid://dm7yntmb5nxxs" path="res://addons/DocCommentDatabase/Icons/Comment Remove/comment_remove_disabled.svg" id="4_ffpt5"]
+[ext_resource type="Script" uid="uid://jlrlxedpmulf" path="res://addons/DocCommentDatabase/Scripts/comment_remove_button.gd" id="5_uyrml"]
+[ext_resource type="Script" uid="uid://brciwwtvab1gb" path="res://addons/DocCommentDatabase/Scripts/comment_name_box.gd" id="6_wqrel"]
+[ext_resource type="Script" uid="uid://b2s47ebni0i5f" path="res://addons/DocCommentDatabase/Scripts/text_edit_one_line.gd" id="7_i3lfl"]
+[ext_resource type="Texture2D" uid="uid://dpumgpf3feq5i" path="res://addons/DocCommentDatabase/Icons/copy.svg" id="8_fin11"]
+[ext_resource type="Script" uid="uid://dy41kf7ahc3x1" path="res://addons/DocCommentDatabase/Scripts/copy_comment.gd" id="9_po8j8"]
+[ext_resource type="Texture2D" uid="uid://b4ry6wb431k25" path="res://addons/DocCommentDatabase/Icons/Comment Move/comment_move_normal.svg" id="10_7f3c5"]
+[ext_resource type="Texture2D" uid="uid://1lpmw0ojhtaa" path="res://addons/DocCommentDatabase/Icons/Comment Move/comment_move_pressed.svg" id="11_onfi0"]
+[ext_resource type="Texture2D" uid="uid://b4wrha3pnfajp" path="res://addons/DocCommentDatabase/Icons/Comment Move/comment_move_hover.svg" id="12_78c0s"]
+[ext_resource type="Texture2D" uid="uid://bde4wwa1fhxjj" path="res://addons/DocCommentDatabase/Icons/Comment Move/comment_move_disabled.svg" id="13_56rny"]
+[ext_resource type="Script" uid="uid://dn3t5u06pow0a" path="res://addons/DocCommentDatabase/Scripts/comment_move.gd" id="14_bgv26"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_dp3pf"]
 content_margin_left = 4.0
@@ -67,29 +67,28 @@ corner_detail = 5
 layout_mode = 3
 anchors_preset = 10
 anchor_right = 1.0
-offset_bottom = 100.0
 grow_horizontal = 2
 metadata/_edit_vertical_guides_ = [-16.0]
 
-[node name="HBoxContainer" type="HBoxContainer" parent="." unique_id=856684345]
+[node name="HBoxContainer2" type="HBoxContainer" parent="." unique_id=703094341]
 layout_mode = 1
 anchors_preset = 10
 anchor_right = 1.0
 offset_bottom = 72.0
 grow_horizontal = 2
 
-[node name="TextureButton" type="TextureButton" parent="HBoxContainer" unique_id=696554677]
+[node name="TextureButton" type="TextureButton" parent="HBoxContainer2" unique_id=128225053]
 custom_minimum_size = Vector2(36, 72)
 custom_maximum_size = Vector2(72, 72)
 layout_mode = 2
-texture_normal = ExtResource("1_c4776")
-texture_pressed = ExtResource("2_lm0ch")
-texture_hover = ExtResource("3_b08ep")
-texture_disabled = ExtResource("4_ubvt3")
+texture_normal = ExtResource("1_ui3ia")
+texture_pressed = ExtResource("2_blald")
+texture_hover = ExtResource("3_njjk3")
+texture_disabled = ExtResource("4_ffpt5")
 stretch_mode = 0
-script = ExtResource("5_lm0ch")
+script = ExtResource("5_uyrml")
 
-[node name="ItemNameEdit" type="TextEdit" parent="HBoxContainer" unique_id=978328441]
+[node name="ItemNameEdit" type="TextEdit" parent="HBoxContainer2" unique_id=2055546855]
 custom_minimum_size = Vector2(0, 64)
 layout_mode = 2
 size_flags_horizontal = 3
@@ -97,23 +96,23 @@ size_flags_vertical = 4
 theme_override_font_sizes/font_size = 32
 placeholder_text = "Item Name"
 scroll_fit_content_width = true
-script = ExtResource("6_b08ep")
+script = ExtResource("6_wqrel")
 
-[node name="ItemName" type="Label" parent="HBoxContainer" unique_id=1425677102]
+[node name="ItemName" type="Label" parent="HBoxContainer2" unique_id=218777183]
 visible = false
 layout_mode = 2
 theme_override_font_sizes/font_size = 42
 text = ":"
 
-[node name="Comment" type="TextEdit" parent="HBoxContainer" unique_id=1243681073]
+[node name="Comment" type="TextEdit" parent="HBoxContainer2" unique_id=637262001]
 visible = false
 layout_mode = 2
 size_flags_horizontal = 3
 theme_override_font_sizes/font_size = 32
 placeholder_text = "Doc Comment"
-script = ExtResource("7_ubvt3")
+script = ExtResource("7_i3lfl")
 
-[node name="Button" type="Button" parent="HBoxContainer" unique_id=1263414003]
+[node name="Button" type="Button" parent="HBoxContainer2" unique_id=561590761]
 visible = false
 custom_minimum_size = Vector2(72, 72)
 layout_mode = 2
@@ -121,21 +120,21 @@ theme_override_styles/normal = SubResource("StyleBoxFlat_dp3pf")
 theme_override_styles/pressed = SubResource("StyleBoxFlat_bw1lg")
 theme_override_styles/hover = SubResource("StyleBoxFlat_kugu0")
 theme_override_styles/disabled = SubResource("StyleBoxFlat_u32ke")
-icon = ExtResource("1_ho4yj")
+icon = ExtResource("8_fin11")
 expand_icon = true
-script = ExtResource("2_dp3pf")
+script = ExtResource("9_po8j8")
 
-[node name="MoveButton" type="TextureButton" parent="HBoxContainer" unique_id=1186167248]
+[node name="MoveButton" type="TextureButton" parent="HBoxContainer2" unique_id=504188840]
 visible = false
 custom_maximum_size = Vector2(72, 72)
 layout_mode = 2
-texture_normal = ExtResource("10_ui3ia")
-texture_pressed = ExtResource("11_blald")
-texture_hover = ExtResource("12_njjk3")
-texture_disabled = ExtResource("13_ffpt5")
+texture_normal = ExtResource("10_7f3c5")
+texture_pressed = ExtResource("11_onfi0")
+texture_hover = ExtResource("12_78c0s")
+texture_disabled = ExtResource("13_56rny")
 stretch_mode = 0
-script = ExtResource("10_kqlmk")
+script = ExtResource("14_bgv26")
 
-[connection signal="pressed" from="HBoxContainer/TextureButton" to="HBoxContainer/TextureButton" method="_on_pressed"]
-[connection signal="focus_exited" from="HBoxContainer/ItemNameEdit" to="HBoxContainer/ItemNameEdit" method="_on_focus_exited"]
-[connection signal="pressed" from="HBoxContainer/Button" to="HBoxContainer/Button" method="_on_pressed"]
+[connection signal="pressed" from="HBoxContainer2/TextureButton" to="HBoxContainer2/TextureButton" method="_on_pressed"]
+[connection signal="focus_exited" from="HBoxContainer2/ItemNameEdit" to="HBoxContainer2/ItemNameEdit" method="_on_focus_exited"]
+[connection signal="pressed" from="HBoxContainer2/Button" to="HBoxContainer2/Button" method="_on_pressed"]

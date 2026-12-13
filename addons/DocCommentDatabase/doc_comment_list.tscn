@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://cck4rvkbmiu8u"]
 
 [ext_resource type="Script" uid="uid://cwkv2piu3gfus" path="res://addons/DocCommentDatabase/Scripts/search_sorter.gd" id="1_p7os7"]
-[ext_resource type="Script" uid="uid://df35dwetl027r" path="res://addons/DocCommentDatabase/scroll_buffer.gd" id="2_n26bl"]
+[ext_resource type="Script" uid="uid://df35dwetl027r" path="res://addons/DocCommentDatabase/Scripts/scroll_buffer.gd" id="2_n26bl"]
 [ext_resource type="Texture2D" uid="uid://qc2ayv1x4max" path="res://addons/DocCommentDatabase/Icons/Comment Add/comment_add_pressed.svg" id="2_p7os7"]
 [ext_resource type="Texture2D" uid="uid://bre1mhjossdpn" path="res://addons/DocCommentDatabase/Icons/Comment Add/comment_add_normal.svg" id="2_x7oe4"]
 [ext_resource type="Texture2D" uid="uid://ch7h2ik4wlhwc" path="res://addons/DocCommentDatabase/Icons/Comment Add/comment_add_hover.svg" id="4_xj582"]
@@ -74,11 +74,13 @@ layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
-offset_top = 97.0
+offset_top = 118.0
 grow_horizontal = 2
 grow_vertical = 2
+horizontal_scroll_mode = 0
 
 [node name="VBoxContainer" type="VBoxContainer" parent="ScrollContainer" unique_id=1734949655]
+propagate_maximum_size = false
 layout_mode = 2
 size_flags_horizontal = 3
 theme_override_constants/separation = 100

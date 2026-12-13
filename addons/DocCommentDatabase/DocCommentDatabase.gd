@@ -14,6 +14,9 @@ var _data: Dictionary[String, String] = {}
 ## A list of all of the comment nodes
 var _doc_comment_nodes = []
 
+## The flip for the comment list creation
+var _list_flip = true
+
 
 ## Called when the node first enters the scene tree
 func _enter_tree():
@@ -25,11 +28,14 @@ func _enter_tree():
 	
 	# Sets the dock's default stuff
 	_dock.default_slot = EditorDock.DOCK_SLOT_LEFT_UL
-	_dock.available_layouts = EditorDock.DOCK_LAYOUT_ALL
+	_dock.available_layouts = EditorDock.DOCK_LAYOUT_VERTICAL | EditorDock.DOCK_LAYOUT_FLOATING
 	
 	# Adds the dock to the scene
 	add_dock(_dock)
-	
+
+
+## Called after all of the node enter the tree
+func _make_comment_list() -> void:
 	# Gets the file if it exists
 	var file = ConfigFile.new()
 	var file_exist = file.load(_comment_file_path)
@@ -53,25 +59,30 @@ func _enter_tree():
 		comment_nodes.get_child(2).visible = true
 		comment_nodes.get_child(3).visible = true
 		comment_nodes.get_child(4).visible = true
+		comment_nodes.get_child(5).visible = true
 		_dock.get_child(0).get_child(0).get_child(0).add_child(new_comment)
 
 
 ## Called every frame the node processes
 func _process(delta: float) -> void:
+	# Makes the comments
+	if _list_flip:
+		_make_comment_list()
+		_list_flip = false
+	
 	# Updates the data
+	_data = {}
 	_doc_comment_nodes = _dock.get_child(0).get_child(0).get_child(0).get_children()
 	if _doc_comment_nodes == []:
 		return
 	_doc_comment_nodes.remove_at(len(_doc_comment_nodes)-1)
 	for node in _doc_comment_nodes:
 		if node is Control:
-			var comment_name = node.get_child(0).get_child(1)
-			if comment_name.visible:
-				continue
+			var comment_name = node.name
 			var comment = node.get_child(0).get_child(3)
 			if comment is TextEdit:
-				_data.set(comment_name.text, comment.text)
-	
+				_data.set(comment_name, comment.text)
+
 	# Updates the config file
 	var file = ConfigFile.new()
 	for key in _data:
