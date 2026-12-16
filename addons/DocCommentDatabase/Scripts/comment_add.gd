@@ -1,6 +1,6 @@
 @tool
 extends TextureButton
-## The code that adds a comment
+## The code for adding comments
 
 ## The comment scene
 @export var _comment: PackedScene

@@ -1,7 +1,6 @@
-
 @tool
 extends TextEdit
-## The code for the text edist that only have one line of text
+## The code for the text edits that should only have one line of text
 
 
 ## Called whenever the player inputs something
